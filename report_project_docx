@@ -1,0 +1,83 @@
+PROJECT REPORT
+Flight Booking Management System
+Submitted By
+Name: Shrestha Pathak
+Course: B.Tech (2nd Year)
+1. Introduction
+The Flight Booking Management System is a Python-based application developed to simplify the process of booking airline tickets. The system manages flight details, passenger information, booking records, and payment information in an organized manner. It reduces manual work and improves the speed and accuracy of booking operations.
+The project uses Python programming along with a database to store and retrieve information efficiently.
+2. Why I Chose This Project
+I chose the Flight Booking Management System because air travel has become one of the most common modes of transportation, and managing flight bookings manually is time-consuming and prone to errors.
+This project allowed me to:
+Apply Python programming concepts in a real-world application.
+Learn how databases are integrated with Python.
+Understand CRUD operations (Create, Read, Update, Delete).
+Improve my problem-solving and logical thinking skills.
+Gain practical experience in software development.
+3. Objectives of the Project
+The main objectives are:
+To automate the flight booking process.
+To maintain passenger information securely.
+To manage flight schedules efficiently.
+To record payment details accurately.
+To generate reports and booking summaries.
+To reduce paperwork and improve data management.
+4. Features of the System
+The Flight Booking Management System provides the following features:
+Flight Management
+Passenger Registration
+Flight Booking
+Payment Management
+Database Storage
+Data Visualization using Graphs
+Easy Record Search and Update
+5. Technologies Used
+Programming Language: Python
+Database: SQL
+IDE: PyCharm
+Database Tool: MySQL
+Libraries: SQLite/MySQL Connector, Matplotlib (for graphs), and other Python libraries.
+6. Project Modules
+1. Flights Module
+Stores flight information.
+Displays available flights.
+Updates flight details.
+2. Passenger Module
+Stores passenger details.
+Maintains passenger records.
+3. Booking Module
+Books flight tickets.
+Stores booking information.
+Allows booking management.
+4. Payment Module
+Records payment details.
+Maintains transaction history.
+5. Graph Module
+Displays booking statistics graphically.
+Helps analyze booking trends.
+7. Advantages
+Easy to use.
+Saves time.
+Reduces manual errors.
+Stores data securely.
+Fast searching and updating of records.
+Organized database management.
+8. Limitations
+Designed for small-scale use.
+Requires a database connection.
+Does not include online payment gateway integration.
+Does not support real-time airline APIs.
+9. Future Enhancements
+The project can be improved by adding:
+User Login and Authentication
+Online Payment Gateway
+Email Ticket Confirmation
+Seat Selection
+Ticket Cancellation and Refund
+Real-Time Flight Status
+Web or Mobile Application Interface
+10. Conclusion
+The Flight Booking Management System successfully demonstrates how Python and SQL can be used to automate airline booking operations. The project provides an efficient way to manage flights, passengers, bookings, and payments while minimizing manual work and reducing errors.
+Developing this project enhanced my understanding of Python programming, database management, and software development practices. It also improved my coding, debugging, and analytical skills. Overall, this project helped me gain practical knowledge and confidence in building real-world applications.
+Outcome:
+This project meets its objectives by providing a simple, user-friendly, and efficient system for managing flight bookings. It serves as a strong foundation for developing more advanced airline reservation systems in the future.
